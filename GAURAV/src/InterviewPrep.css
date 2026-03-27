@@ -1,0 +1,146 @@
+/* =========================================================
+   INTERVIEW PREP STYLES
+   This file separates the "Logic" (React) from the "Design" (CSS).
+   It makes code much cleaner and easier to read!
+   ========================================================= */
+
+/* --- Container for the whole page --- */
+.interview-page-container {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #f8fafc;
+  border-radius: 24px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.interview-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #111827;
+}
+
+.interview-subtitle {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #6b7280;
+}
+
+.interview-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+/* --- Card style for each challenge --- */
+.challenge-section {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin: 10px 0;
+  background: #fff;
+}
+
+/* --- CALCULATOR SPECIFIC --- */
+.calculator-box {
+  max-width: 300px;
+  background: #333;
+  padding: 20px;
+  border-radius: 16px;
+  margin: 0 auto;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.calc-memory {
+  color: #aaa;
+  text-align: right;
+  font-size: 12px;
+  height: 18px;
+}
+
+.calc-display {
+  background: #0a0a0a;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: right;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calc-btn {
+  color: #fff;
+  border: none;
+  padding: 15px 0;
+  border-radius: 8px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.calc-btn:hover {
+  filter: brightness(1.1);
+  transform: scale(1.02);
+}
+
+/* --- STOPWATCH SPECIFIC --- */
+.stopwatch-display-box {
+    padding: 20px;
+    text-align: center;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.stopwatch-time {
+    font-size: 3rem;
+    margin: 1rem 0;
+}
+
+.stopwatch-controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* --- INFINITE SCROLL SPECIFIC --- */
+.scroll-viewport {
+    height: 300px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.scroll-post {
+    padding: 30px 10px;
+    margin: 10px 0;
+    background: #f9f9f9;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* --- SEARCH BAR SPECIFIC --- */
+.search-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* --- TIP BANNER --- */
+.tip-banner {
+  margin-top: 50px;
+  padding: 20px;
+  background: #fffbeb;
+  border-radius: 12px;
+  border: 1px solid #fde68a;
+}

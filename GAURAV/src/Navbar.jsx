@@ -22,7 +22,7 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-container">
-        
+
         {/* --- OLD WAY: Anchor Hash Links ---
         <div className="navbar-logo">
           MyApp.
@@ -33,7 +33,7 @@ export default function Navbar() {
         <Link to="/" className="navbar-logo" style={{ textDecoration: 'none' }}>
           MyApp.
         </Link>
-        
+
 
         <ul className="navbar-links desktop-only">
           {/* --- OLD WAY: Standard HTML Anchor Links ---
@@ -42,13 +42,16 @@ export default function Navbar() {
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
           ------------------------------------------ */}
-          
+
           {/* --- NEW WAY: React Router Links --- */}
           <li><Link to="/">Home</Link></li>
           <li><Link to="/tours">Tours</Link></li>
           {/* We haven't built these pages yet, but we'll link them to / just for now */}
-          <li><Link to="/about">About</Link></li> 
+          <li><Link to="/about">About</Link></li>
           <li><Link to="/contact">Contact</Link></li>
+          <li><Link to="/support">Support</Link></li>
+          <li><Link to="/Special_Support">Special_Support</Link></li>
+          <li className="nav-highlight"><Link to="/interview-prep">🔥 Interview Prep</Link></li>
         </ul>
 
         <button className="mobile-menu-btn" onClick={toggleMenu}>
@@ -58,7 +61,7 @@ export default function Navbar() {
 
       {isOpen && (
         <div className="mobile-menu">
-           {/* --- OLD WAY: Mobile Standard Anchor Links ---
+          {/* --- OLD WAY: Mobile Standard Anchor Links ---
           <ul className="navbar-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#tours">Tours</a></li>
@@ -74,6 +77,9 @@ export default function Navbar() {
             <li><Link to="/tours" onClick={toggleMenu}>Tours</Link></li>
             <li><Link to="/about" onClick={toggleMenu}>About</Link></li>
             <li><Link to="/contact" onClick={toggleMenu}>Contact</Link></li>
+            <li><Link to="/support" onClick={toggleMenu}>Support</Link></li>
+            <li><Link to="/Special_Support" onClick={toggleMenu}>Special_Support</Link></li>
+            <li><Link to="/interview-prep" onClick={toggleMenu} style={{ color: '#ff4d4f', fontWeight: 'bold' }}>🔥 Interview Prep</Link></li>
           </ul>
         </div>
       )}

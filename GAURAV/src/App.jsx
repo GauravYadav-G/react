@@ -3,7 +3,11 @@ import Navbar from './Navbar.jsx';
 
 // Import our individual "Pages"
 import Home from './Home.jsx';
-import Tours from './Tours.jsx'; 
+import Tours from './Tours.jsx';
+// Notice we import it with a Capital "S" so React knows it's a Custom Component!
+import Support from './support.jsx';
+import Special_Support from './Special_Support.jsx';
+import InterviewPrep from './InterviewPrep.jsx';
 
 // =========================================================
 // INTERVIEW TIP: React Router `Routes` and `Route`
@@ -52,12 +56,22 @@ export default function App() {
       <Routes>
         {/* If the user is at "yourwebsite.com/", show the Home Hero component */}
         <Route path="/" element={<Home />} />
-        
+
         {/* If the user is at "yourwebsite.com/tours", show the Cards */}
         <Route path="/tours" element={<Tours />} />
-        
+
+        {/* 
+          Notice we are using <Support /> here, NOT <Contact />! 
+          We want to load the component we just imported from support.jsx! 
+        */}
+        <Route path="/support" element={<Support />} />
+        <Route path="/Special_Support" element={<Special_Support />} />
+
+        {/* --- NEW INTERVIEW PAGE --- */}
+        <Route path="/interview-prep" element={<InterviewPrep />} />
+
         {/* We can even add a "Catch All" (404 page) if the URL is typed wrong */}
-        <Route path="*" element={<h1 style={{textAlign: 'center', padding: '50px'}}>404 - Page Not Found!</h1>} />
+        <Route path="*" element={<h1 style={{ textAlign: 'center', padding: '50px' }}>404 - Page Not Found!</h1>} />
       </Routes>
     </>
   );

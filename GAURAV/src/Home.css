@@ -9,12 +9,12 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  
+
   /* Make the home section take up a large portion of the screen height */
-  min-height: 60vh; 
-  padding: 4rem 2rem;
+  min-height: 90vh;
+  padding: 6rem 15rem;
   background-color: var(--card-bg, #ffffff);
-  
+
   /* A nice subtle line separating the Home component from the Tours cards */
   border-bottom: 1px solid var(--border-color, #f3f4f6);
 }
@@ -42,12 +42,13 @@
   background-color: var(--primary-color, #5B63B7);
   color: white;
   padding: 1rem 2.5rem;
-  border-radius: 9999px; /* Gives it the 'pill' shape */
+  border-radius: 9999px;
+  /* Gives it the 'pill' shape */
   font-size: 1.125rem;
   font-weight: bold;
   border: none;
   cursor: pointer;
-  
+
   /* 'transition' tells the browser to smoothly animate color/movement! */
   transition: transform 0.2s ease, background-color 0.2s ease;
   box-shadow: 0 10px 15px -3px rgba(91, 99, 183, 0.4);
@@ -56,5 +57,18 @@
 .primary-btn:hover {
   background-color: var(--primary-hover, #4f46e5);
   /* translateY(-3px) magically lifts the button upwards when hovered! */
-  transform: translateY(-3px); 
+  transform: translateY(-3px);
+}
+
+/* Standard CSS (no Tailwind needed!) */
+.bg-mountain-hero {
+  background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2000&auto=format&fit=crop');
+}
+
+.bg-cover {
+  background-size: cover;
+}
+
+.bg-center {
+  background-position: center;
 }
