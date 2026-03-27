@@ -1,0 +1,60 @@
+/* Home.css */
+
+/* 
+  INTERVIEW TIP: Reusable Sections
+  We use Flexbox to center our massive welcome message on the screen.
+*/
+.home-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+  /* Make the home section take up a large portion of the screen height */
+  min-height: 60vh; 
+  padding: 4rem 2rem;
+  background-color: var(--card-bg, #ffffff);
+  
+  /* A nice subtle line separating the Home component from the Tours cards */
+  border-bottom: 1px solid var(--border-color, #f3f4f6);
+}
+
+.home-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--text-main, #111827);
+  margin-bottom: 1rem;
+  letter-spacing: -0.05em;
+}
+
+.home-content p {
+  font-size: 1.25rem;
+  color: var(--text-muted, #9ca3af);
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+  /* Center the paragraph */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Interview Tip: CSS Animations */
+.primary-btn {
+  background-color: var(--primary-color, #5B63B7);
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 9999px; /* Gives it the 'pill' shape */
+  font-size: 1.125rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  
+  /* 'transition' tells the browser to smoothly animate color/movement! */
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 10px 15px -3px rgba(91, 99, 183, 0.4);
+}
+
+.primary-btn:hover {
+  background-color: var(--primary-hover, #4f46e5);
+  /* translateY(-3px) magically lifts the button upwards when hovered! */
+  transform: translateY(-3px); 
+}

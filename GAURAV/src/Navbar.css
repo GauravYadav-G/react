@@ -1,0 +1,101 @@
+/* Navbar.css */
+
+/* 
+  INTERVIEW TIP: CSS Modularity 
+  It is a best practice to keep component-specific CSS in a separate file. 
+  This prevents your global styles (like index.css) from becoming massive and unmanageable.
+*/
+
+.navbar {
+  background-color: var(--card-bg, #ffffff); /* Fallback to white if variable fails */
+  border-bottom: 1px solid var(--border-color, #f3f4f6);
+  
+  /* position: sticky makes the navbar stick to the top as you scroll down */
+  position: sticky; 
+  top: 0;
+  z-index: 50; /* Keeps navbar layered on top of other content (like the cards) */
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between; /* Pushes Logo left, Menu right */
+  align-items: center; /* Vertically centers items */
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--primary-color, #5B63B7);
+  cursor: pointer;
+  letter-spacing: -0.05em;
+}
+
+.navbar-links {
+  list-style: none; /* Removes the ugly default bullet points */
+  display: flex;
+  gap: 2.5rem; /* Space between links */
+}
+
+.navbar-links li a {
+  text-decoration: none; /* Removes underlines */
+  color: var(--text-main, #111827);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-links li a:hover {
+  color: var(--primary-color, #5B63B7);
+}
+
+/* 
+  Mobile Hamburger Menu Button styling. 
+  By default we style it, but we completely hide it on Desktop later.
+*/
+.mobile-menu-btn {
+  background: none;
+  border: 1px solid var(--border-color, #f3f4f6);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--text-main, #111827);
+}
+
+.mobile-menu-btn:hover {
+  background-color: var(--bg-color, #f8fafc);
+}
+
+/* Styling the dropdown part of the mobile menu */
+.mobile-menu {
+  background-color: var(--card-bg, #ffffff);
+  border-top: 1px solid var(--border-color, #f3f4f6);
+  padding: 1.5rem;
+}
+
+.mobile-menu .navbar-links {
+  flex-direction: column; /* Stack the links vertically instead of in a row */
+  gap: 1rem;
+  text-align: center;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN (Media Queries)
+   ========================================================= */
+
+/* Mobile devices: hide the desktop menu */
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+}
+
+/* Desktop devices: hide the hamburger button and dropdown */
+@media (min-width: 769px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+}
